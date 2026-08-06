@@ -7,6 +7,5 @@ nomes.append('Joaquim')
 print(nomes)
 print('Tamanho: ', len(nomes))
 print(nomes)
-
 for i in range(len(nomes)):
     print(nomes[i])

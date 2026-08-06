@@ -1,4 +1,5 @@
 from os import system
+
 while True:
     system('cls')#Limpa a tela
     print("***Dias da Semana***")
@@ -9,6 +10,7 @@ while True:
         continue # Retorna para o início do loop
     except:
         continue
+
 diasSemana = ("Domingo", "Segunda-feira","Terça-feira","Quarta-feira","Quinta-feira","Sexta-feira", "Sábado")
 print(diasSemana[nDia-1])
 
