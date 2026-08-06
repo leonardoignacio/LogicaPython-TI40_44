@@ -7,5 +7,6 @@ while(True): #while = enquanto
     tFahr = float(tCelsius) *1.8 +32
     print("A temperatura ", tCelsius, "°C em Fahrenheit é ", tFahr, "°F")
     parada = input("Digite X para finalizar ou qualquer tecla para continuar")
+
     if (parada=="x" or "X"): # if = se
         break
